@@ -42,7 +42,7 @@ function App() {
         <li class="nav-item px-lg-2">
           <Link class="nav-link" to="/projects">Projects</Link>
         </li>
-        <li class="nav-item px-lg-2">
+        <li class="nav-item ps-lg-2">
           <Link class="nav-link" to="/contact">Connect</Link>
         </li>
 
